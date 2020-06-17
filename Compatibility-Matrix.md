@@ -1,0 +1,20 @@
+## Supported versions of IntelliJ (There is some level of support for CLion but it's still a work in progress)
+
+| Plugin Version | IntelliJ Versions | release notes |
+| :--- | :--- | :--- |
+| 1.24.* | 2019.3.* - 2020.1.* | support for IntelliJ 2020.1 |
+| 1.23 | 2019.3.* | bug fixes, new project logo and additional options when creating new D source files |
+| 1.22 | 2019.2.* - 2019.3 | support for IntelliJ 2019.3 |
+| 1.21 | 2019.2.* | Bug Fixes |
+| 1.20.1 | 2019.2.* | support for IntelliJ 2019.2.* (fixes some major bugs) |
+| 1.20 | 2019.2.* | support for IntelliJ 2019.2.* (PLEASE DO NOT USE THIS BUILD) |
+| 1.19 | 2019.1.* | support for IntelliJ 2019.1.* |
+| 1.18.* | 2018.3 - 2018.3.* | support for IntelliJ 2018.3.* |
+| 1.17.* | 2018.1.* - 2018.2.* | bug fixes and experimental support for AppCode and CLion |
+| 1.16.* | 2017.3.* - 2018.1.* | support for IntelliJ 2018.1, processing D libs in background, UI changes, and fix various bugs |
+| 1.15.4 | 2017.2.* - 2017.3.* | bug fixes (xmas release) |
+| 1.15.3 | 2017.2.* - 2017.3.* | bug fixes (dropped 2017.1.* support) |
+| 1.15.2 | 2017.1.* - 2017.3.* | added Structure View, code folding, bug fixes |
+| 1.15.1 | 2017.1.* - 2017.3.* | bug fixes |
+| 1.15 | 2017.1.* - 2017.3.* | bug fixes |
+| 1.14 | 2017.1.* - 2017.3.* | added support for debugging via GDB and error reporting via [sentry.io](https://sentry.io) |
