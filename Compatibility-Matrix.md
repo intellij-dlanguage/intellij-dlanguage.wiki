@@ -2,7 +2,8 @@
 
 | Plugin Version | IntelliJ Versions | release notes |
 | :--- | :--- | :--- |
-| 1.26 | 2020.3.* | support for IntelliJ 2020.3 |
+| 1.27 | TODO | TODO [changelist](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/27) |
+| 1.26 | 2020.3.* - 2021.1.* | support for IntelliJ 2020.3 and 2021.1 [changelist](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/26) |
 | 1.25.* | 2020.2.* | support for IntelliJ 2020.2 |
 | 1.24.* | 2019.3.* - 2020.1.* | support for IntelliJ 2020.1 |
 | 1.23 | 2019.3.* | bug fixes, new project logo and additional options when creating new D source files |
