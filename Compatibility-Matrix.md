@@ -2,6 +2,7 @@
 
 | Plugin Version | IntelliJ Versions | release notes |
 | :--- | :--- | :--- |
+| 1.27.2 | 2021.2 - 2022.1.* | [1.27.2 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/31?closed=1) |
 | 1.27.1 | 2021.2 - 2021.3.* | [1.27.1 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/30?closed=1) |
 | 1.27 | 2021.2 - 2021.3.* | [1.27 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/27?closed=1) |
 | 1.26.* | 2020.3.* - 2021.2.* | support for IntelliJ 2020.3 and 2021.1 [changelist](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/26) (1.26.1 needed for Intellij 2021.2) |
