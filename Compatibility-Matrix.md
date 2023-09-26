@@ -2,6 +2,7 @@
 
 | Plugin Version | IntelliJ Versions | release notes |
 | :--- | :--- | :--- |
+| 1.32.2 | 2023.2.* | [1.32.2 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/51?closed=1) | 
 | 1.32.1 | 2023.2.* | bugfix | 
 | 1.32 | 2023.2.* | added support for IntelliJ 2023.2.* | 
 | 1.31.2 | 2023.1.* | bugfix | 
