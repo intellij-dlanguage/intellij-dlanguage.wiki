@@ -2,6 +2,7 @@
 
 | Plugin Version | IntelliJ Versions | release notes |
 | :--- | :--- | :--- |
+| 1.35 | 2024.2 - 2024.2.* | [1.35 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/60?closed=1) |
 | 1.34 | 2023.2 - 2024.1 | [1.34 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/56?closed=1) |
 | 1.33 | 2023.2 - 2024.1 | [1.33 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/55?closed=1) |
 | 1.32.5 | 2023.2 - 2023.* | [1.32.5 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/54?closed=1) |
