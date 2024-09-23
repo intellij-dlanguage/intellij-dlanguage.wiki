@@ -9,7 +9,7 @@ You will also need to have added the path to your gdb installation. This can be 
 _Settings_ -> _Languages & Frameworks_ -> _D Tools_ -> _GDB_
 
 ### Using a run configuration
-
+![intellij-dlang-debugger](https://github.com/user-attachments/assets/6937e883-7867-4758-b3f6-ad78fe5a334c)
 
 ## Debugging on Windows
 
