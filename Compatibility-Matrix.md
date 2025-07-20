@@ -1,8 +1,10 @@
 ## Supported versions of IntelliJ IDEA (other Jetbrains IDE's are not currently supported)
 
+Available releases can also be viewed in the Jetbrains Marketplace: https://plugins.jetbrains.com/plugin/8115-d-language/versions
+
 | Plugin Version | IntelliJ Versions | release notes |
 | :--- | :--- | :--- |
-| 1.37.1 (TBE) | 2024.3 - 2025.1.* | [1.37.1 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/67?closed=1) |
+| 1.37.1 | 2024.3 - 2025.1.* | [1.37.1 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/67?closed=1) |
 | 1.37 | 2024.3 - 2025.1.* | [1.37 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/66?closed=1) |
 | 1.36.4 | 2024.2 - 2024.3.* | [1.36.4 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/65?closed=1) |
 | 1.36.3 | 2024.2 - 2024.3.* | [1.36.3 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/64?closed=1) |
