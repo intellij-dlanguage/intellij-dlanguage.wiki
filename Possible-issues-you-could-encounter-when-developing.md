@@ -1,1 +1,0 @@
-1. If you getting a NoClassDefFoundException for the DLanguageTypes class, this is most likely caused by a runtime exception in DElementTypeFactory.
