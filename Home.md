@@ -5,7 +5,7 @@ Support for the D programming language within IntelliJ IDEA and other IntelliJ b
 ### From the marketplace
 Download and install IntelliJ IDEA. From IntelliJ's main menu go to `Settings > Plugins` and in the *Marketplace* tab search For "D Language".
 
-<img width="620" alt="" src="https://github.com/user-attachments/assets/984e84a4-7f1b-431d-a1b7-d600459753d3" />
+<img width="620" alt="" src="https://github.com/user-attachments/assets/62b6b3a9-84b8-493b-9e7e-068a1e3225c1" />
 
 Click the *Install* button. Once the plugin is downloaded and installed the IDE will prompt to restart the IDE.
 
