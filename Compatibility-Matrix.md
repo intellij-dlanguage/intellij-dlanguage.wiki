@@ -4,6 +4,8 @@ Available releases can also be viewed in the Jetbrains Marketplace: https://plug
 
 | Plugin Version | IntelliJ Versions | release notes |
 | :--- | :--- | :--- |
+| 1.40 | 2026.2 - TBD | [1.40 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/77?closed=1) |
+| 1.39.4 | 2025.3 - 2025.3.* | [1.39.4 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/76?closed=1) |
 | 1.39.3 | 2025.3 - 2025.3.* | [1.39.3 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/75?closed=1) |
 | 1.39.2 | 2025.3 - 2025.3.* | [1.39.2 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/74?closed=1) |
 | 1.39.1 | 2025.3 - 2025.3.* | [1.39.1 milestone](https://github.com/intellij-dlanguage/intellij-dlanguage/milestone/73?closed=1) |
